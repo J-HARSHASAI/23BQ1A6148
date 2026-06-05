@@ -4,3 +4,9 @@ QUESTION1/.vite/
 QUESTION1/coverage/
 QUESTION1/*.log
 QUESTION1/.DS_Store
+QUESTION2/node_modules/
+QUESTION2/.next/
+QUESTION2/out/
+QUESTION2/coverage/
+QUESTION2/*.log
+QUESTION2/.DS_Store
