@@ -1,0 +1,6 @@
+body { font-family: Inter, system-ui, Arial, sans-serif; margin: 0; padding: 0; }
+.app { max-width: 900px; margin: 24px auto; padding: 16px; }
+.controls { display:flex; gap:8px; align-items:center; margin-bottom:12px }
+.card { border:1px solid #e1e1e1; padding:12px; border-radius:6px; margin-bottom:8px }
+.meta { color:#666; font-size:0.9rem }
+.download { margin-left:auto }

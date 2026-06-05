@@ -1,0 +1,6 @@
+QUESTION1/node_modules/
+QUESTION1/dist/
+QUESTION1/.vite/
+QUESTION1/coverage/
+QUESTION1/*.log
+QUESTION1/.DS_Store
